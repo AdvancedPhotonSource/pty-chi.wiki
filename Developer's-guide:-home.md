@@ -1,0 +1,1 @@
+Welcome to developer's guide! Here you can find documentations and instructions that will help you contribute to this package, which includes the UML class diagram, adding features and interface knobs, and continuous integration.
