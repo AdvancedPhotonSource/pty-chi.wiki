@@ -1,5 +1,3 @@
-[TOC]
-
 # Introduction
 
 Continuous integration (CI), also known as nightly test or nightly regression, is a system consisted of a workflow manager, a series of testers, and a testing platform. When a commit is pushed to the GitHub repository, a pull request is created, or when a new release is published, CI runs the testers on the testing platform to make sure the new code does not cause anything unexpected. 
