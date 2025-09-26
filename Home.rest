@@ -1,6 +1,0 @@
-.. image:: https://github.com/AdvancedPhotonSource/pty-chi/blob/main/docs/source/img/logo.png
-   :alt: Pty-chi Logo
-   :align: center
-   :width: 200px
-
-Welcome to the guide for Pty-Chi develops and contributors! Here you can find documentations and instructions that will help you contribute to Pty-Chi, which includes the UML class diagram, adding features and interface knobs, and continuous integration.
